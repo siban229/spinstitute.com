@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 110">
+<defs><path id="rim" d="M13,64 A43,43 0 1 1 97,64"/><path id="base" d="M12 72 A48 48 0 0 0 98 72"/></defs>
+<circle cx="55" cy="55" r="54" fill="#ac1022"/>
+<g stroke="#ffd378" fill="none"><circle cx="55" cy="55" r="51.5"/><circle cx="55" cy="55" r="38" fill="#fffae4" stroke-width="2"/></g>
+<g font-family="Arial,sans-serif" font-size="7.35" font-weight="bold" fill="white" text-anchor="middle">
+<text letter-spacing=".55"><textPath href="#rim" startOffset="50%">SP INSTITUTE OF CAREER DEVELOPMENT</textPath></text>
+<text letter-spacing="2" font-size="8.5"><textPath href="#base" startOffset="50%">TASGAON</textPath></text></g>
+<path fill="#f8cb48" d="M27 56a28 28 0 1 1 56 0z"/><path fill="#b41024" d="M21 60Q41 56 55 69Q68 56 89 60L86 69Q66 66 55 73Q41 66 24 69Z"/>
+<path stroke="#58152c" stroke-width="2" fill="none" d="M24 71Q41 69 55 75Q68 69 86 71"/>
+<text x="52" y="58" fill="#ae0a20" font-family="Arial,sans-serif" font-weight="1000" font-size="41" stroke="#ae0a20" stroke-width="1.5" letter-spacing="-4" text-anchor="middle">SP</text>
+<text x="55" y="84" fill="#271c26" font-family="Arial,sans-serif" font-weight="bold" font-size="7.5" letter-spacing="1" text-anchor="middle">ACADEMY</text>
+<g fill="#ffcb46"><circle cx="15" cy="76" r="2.6"/><circle cx="95" cy="76" r="2.6"/></g>
+</svg>
